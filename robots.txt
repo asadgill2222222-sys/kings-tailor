@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kings-tailor-uae.vercel.app/sitemap.xml
